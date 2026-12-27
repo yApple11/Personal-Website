@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+}
+html {
+    background-color: rgb(165, 170, 11);
+}
+h1 {
+    font-size: 48px;
+}
+img {
+    margin-left: 20px;
+    height: 15px;
+    width: auto;
+}
+nav {
+    font-size: 2em;
+    padding: 5px;
+}
+table {
+    
+}
