@@ -1,27 +1,38 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
         <link rel="stylesheet" href="styles.css" />
         <title>My Personal Website</title>
     </head>
     <body>
-        <div class="container">
-            <div class="box" id="link">
-                <a href = "https://www.github.com/yapple11"><img style = "width: 3em; " src= "github%20logo.png" alt = "GitHub logo"></a>
+        <div class="header">
+            <div class="header" id="github">
+                <a href="https://www.github.com/yapple11"><model-viewer 
+                    interaction-prompt="none" camera-controls disable-zoom camera-orbit="0deg 90deg auto".
+                    auto-rotate auto-rotate-delay="2000" rotation-per-second="1000%" 
+                    alt=github logo src="/GitHubLogo_matte_black.glb" style="height: 50px; width:50px;"></model-viewer>
+                </a>
             </div>
-            <div class="box" id="title">
+            <div class="header" id="title">
                 <h1>Welcome to my personal website</h1>
             </div>
         </div>
-        <h2>My name is Yaseen Baladi and I'm a Sophmore at <a href = "https://walnuthillseagles.com/home/">Walnut Hills High School</a></h2>
-        <h2>So what do you want to know about me</h2>
-        <table>
-            <tr> <!-- tr Indicates row (horizontal) while th indicates column-->
-                <th><button><a href="projects.html">projects</button></th>
-                <th><button><a href="info.html">further information about me</button></th>
-                <th><button><a href="coolness.html">some random cool stuff</button></th>
-            <tr>
-        </table>
+        <div class="info">
+            <div class="info" id="logo">
+                <model-viewer camera-controls interaction-prompt="none" disable-zoom alt="glass apple logo" src="/Apple_glass.glb" style="height: 250px; width:250;"></model-viewer>
+            </div>
+            <div class="info" id="info">
+                <h2>My name is Yaseen Baladi and I'm a Sophmore at <a href = "https://walnuthillseagles.com/home/">Walnut Hills High School</a></h2>
+            </div>
 
+        </div>
+
+        <h2>So what do you want to know about me</h2>
+        <div class="buttons">
+            <div class="buttons" id="projects"><button><a href="projects.html">projects</button></div>
+            <div class="buttons" id="info"><button><a href="info.html">further information about me</button></div>
+            <div class="buttons" id="info"><button><a href="coolness.html">some random cool stuff</button></div>
+        </div>
     </body>
 </html>
