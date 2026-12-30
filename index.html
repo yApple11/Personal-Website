@@ -3,6 +3,8 @@
     <head>
         <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
         <link rel="stylesheet" href="styles.css" />
+        <link rel="icon" href="/logo.png">
+
         <title>My Personal Website</title>
     </head>
     <div class="header">
@@ -10,7 +12,7 @@
             <a href="https://www.github.com/yapple11"><model-viewer 
                 interaction-prompt="none" camera-controls disable-zoom camera-orbit="0deg 90deg auto"
                 auto-rotate auto-rotate-delay="2000" rotation-per-second="1000%" 
-                alt=github logo src="/GitHubLogo_matte_black.glb" style="height: 50px; width:50px;"></model-viewer>
+                alt=github logo src="/GitHubLogo_matte_black.glb" style="height: 4vw; width:4vw;"></model-viewer>
             </a>
         </div>
         <div class="header" id="title">
@@ -20,10 +22,11 @@
     <body> <!--so body actually starts immediately after header, so this is basically just symbolic-->
         <div class="info">
             <div class="info" id="logo">
-                <model-viewer camera-controls interaction-prompt="none" disable-zoom alt="glass apple logo" src="/Apple_glass.glb" style="height: 400px; width:400px;"></model-viewer>
+                <!--Add change color and material from https://modelviewer.dev/examples/scenegraph/#changeColor-->
+                <model-viewer camera-orbit="0deg 90deg auto" camera-controls autoplay animation-name="Switch_Sides" interaction-prompt="none" disable-zoom alt="yadodecahedron" src="/yadoddecahedron.glb" style="height: 30vw; width:30vw;"></model-viewer>
             </div>
             <div class="info" id="info">
-                <h2>My name is Yaseen Baladi and I'm a Sophmore at <a href = "https://walnuthillseagles.com/home/">Walnut Hills High School</a>. I'm the founder and leader of the <a href="https://nutsandbolts.vercel.app">Nuts and Bolts club</a> and am in charge of the webiste for <a href="walmun.org">Walnut Hills's Model UN</a>. I also play <a href="waterpolo.html">waterpolo</a>.</h2>
+                <h2>My name is Yaseen Baladi and I'm a Sophmore at <a href = "https://walnuthillseagles.com/home/">Walnut Hills High School</a>. I'm the founder and leader of the <a href="https://nutsandbolts.vercel.app">Nuts and Bolts club</a> and am in charge of the webiste for <a href="https://sites.google.com/cincinnatips.org/walmun/home">Walnut Hills's Model UN</a>. I also play <a href="waterpolo.html">waterpolo</a>.</h2>
                 <h2></h2>
             </div>
 
