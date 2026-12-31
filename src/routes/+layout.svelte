@@ -12,11 +12,11 @@
 .whole-top{
 	position: relative;
 	top: 0;
-	left: 6vw;
+	left: 12.5vw;
 	background: #E8CB86;
 	border: 3px solid black;
 	border-radius: 3vw;
-	width: 80%;
+	width: 60%;
 }
 	
 .top{
@@ -51,7 +51,6 @@ a:hover {
 	<nav>
 		<a href="/">Home</a>
 		<a href="/projects">Projects</a>
-		<a href="/info">More about me</a>
 		<a href="/coolness">Cool stuff</a>
 		<!--<a href="/stats">coding stats</a>-->
 		<!--need to add all of these-->
