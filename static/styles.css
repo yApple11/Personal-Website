@@ -80,7 +80,7 @@ button {
     border: 5px solid black;
     padding: 2vw 2vw;
 }
-.finished.projects, .unfinished.projects{
+.finished.projects,unfinished.projects{
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
