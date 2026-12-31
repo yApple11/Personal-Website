@@ -30,6 +30,13 @@ nav {
 	justify-content: center;
 	gap: 2vw;
 }
+a {
+	transition: transform 0.1s ease;
+	text-decoration: none;
+}
+a:hover {
+	transform: scale(1.1);
+}
 
 </style>
 <div class="whole-top">

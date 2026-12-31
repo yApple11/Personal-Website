@@ -6,7 +6,6 @@ html {
     margin-left: 15vw;
     margin-right:15vw;
 }
-
 h1 {
     margin-top: 1vw;
     font-size: 4vw;
@@ -15,6 +14,10 @@ h1 {
 h2 {
     line-height: 3vw;
     font-size:1.7vw;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+p {
+    font-family:Arial, Helvetica, sans-serif ;
 }
 button {
     background-color: aqua;
@@ -44,7 +47,7 @@ button {
     display: flex;
     flex-direction:row;
     gap: .5vw;
-    flex-wrap: 
+    flex-wrap: wrap;
 }
 .home-button{
     border-radius: 2em;
@@ -63,11 +66,8 @@ button {
         width: 20vw;
         border-radius: 2em;
     }
-    h1{
-        font-size:4vw;
-    }
     h2{
-        font-size: 2.5vw;
+        font-size: 2vw;
         margin-bottom: 0;
     }
     p{
@@ -103,4 +103,7 @@ nav{
     flex-direction: row;
     gap: 10px;
     align-items: center;
+}
+a { 
+    text-decoration: none;
 }
