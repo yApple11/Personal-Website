@@ -63,10 +63,6 @@ button {
         width: 20vw;
         border-radius: 2em;
     }
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 10px;
     h1{
         font-size:4vw;
     }
@@ -79,14 +75,32 @@ button {
         margin-top: 0;
         margin-bottom: 0;
     }
-}
-#hackpad,#Cocoa{
     width: 20vw;
-    flex-direction: column;
     border-radius: 2em;
     border: 5px solid black;
     padding: 2vw 2vw;
 }
+.finished.projects, .unfinished.projects{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+
+}
 #Cocoa{
     background-color: #B79081;
+}
+
+nav{
+    font-size: 2vw;
+    font-family: Arial;
+    text-align: center;
+    margin-bottom: 2vw;
+}
+.sidebyside{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
 }
